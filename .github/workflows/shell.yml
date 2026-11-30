@@ -8,3 +8,11 @@ on:
 jobs:
   shellcheck:
    
+       runs-on: ubuntu-latest
+
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: health-check.sh without args must exit with code 2
+
