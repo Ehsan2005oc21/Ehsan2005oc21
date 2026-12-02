@@ -1,18 +1,30 @@
 name: shell
 
 on:
-  pull_request:
   push:
     branches: [main]
+  pull_request:
 
 jobs:
   shellcheck:
-   
-       runs-on: ubuntu-latest
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run shellcheck on all .sh files
+        run: find . -name '*.sh' -not -path './.git/*' -print0 | xargs -0 shellcheck
 
   smoke:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: health-check.sh without args must exit with code 2
-
+      - name: health-check.sh should exit with code 2
+        run: |
+          chmod +x health-check.sh
+          set +e
+          ./health-check.sh
+          code=$?
+          echo "exit code: $code"
+          if [ "$code" -ne 2 ]; then
+            echo "Expected exit code 2, got $code"
+            exit 1
+          fi
