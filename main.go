@@ -8,7 +8,7 @@ import (
 	"strings"
 
 	"golang.org/x/crypto/bcrypt"
-	_ "modernc.org/sqlite" // SQLite driver (pure Go, no CGO needed)
+	_ "modernc.org/sqlite" 
 )
 
 var reader = bufio.NewReader(os.Stdin)
@@ -16,9 +16,9 @@ var reader = bufio.NewReader(os.Stdin)
 func ask(prompt string) string {
 	fmt.Print(prompt)
 	text, _ := reader.ReadString('\n')
-	return strings.TrimSpace(text)
+	return strings.TrimSpace(text) 
 }
-
+//Ai used here, sorry!!
 func initDB() (*sql.DB, error) {
 	db, err := sql.Open("sqlite", "users.db")
 	if err != nil {
@@ -29,15 +29,15 @@ func initDB() (*sql.DB, error) {
 		id INTEGER PRIMARY KEY AUTOINCREMENT,
 		username TEXT NOT NULL UNIQUE,
 		email TEXT NOT NULL,
-		password_hash TEXT NOT NULL
-	)`)
+		password_hash TEXT NOT NULL 
+	)`) //don't know anything about this mohandes$
 	if err != nil {
 		return nil, err
 	}
 
 	return db, nil
 }
-
+//registration
 func register(db *sql.DB) {
 	fmt.Println("\n--- Register ---")
 	username := ask("Username: ")
@@ -55,7 +55,7 @@ func register(db *sql.DB) {
 		return
 	}
 
-	_, err = db.Exec("INSERT INTO users (username, email, password_hash) VALUES (?, ?, ?)",
+	_, err = db.Exec("INSERT INTO users (username, email, password_hash) VALUES (?, ?, ?)", //and here i asked Ai
 		username, email, string(hash))
 	if err != nil {
 		fmt.Println("Registration failed (username may already exist).")
@@ -63,7 +63,7 @@ func register(db *sql.DB) {
 	}
 	fmt.Println("Registration successful!")
 }
-
+//login
 func login(db *sql.DB) {
 	fmt.Println("\n--- Login ---")
 	username := ask("Username: ")
@@ -85,7 +85,7 @@ func login(db *sql.DB) {
 
 	fmt.Printf("Login successful! Welcome, %s\n", username)
 }
-
+//database usage
 func main() {
 	db, err := initDB()
 	if err != nil {
@@ -109,3 +109,5 @@ func main() {
 		}
 	}
 }
+
+//from line 40-110, I know what happened, but before that, I don't have any idea
