@@ -78,12 +78,12 @@ l>~<!]_ ;'`:;,~/n!i~~:"."^,;:,:!!;"^'''':>!^....................................
   <img src="https://img.shields.io/badge/Cybersecurity-learning-02060d?style=for-the-badge&logo=hackthebox&logoColor=00d9ff&labelColor=02060d&color=00d9ff" alt="Cybersecurity">
 </p>
 
-<p align="center"><img src="assets/h-radar.svg" alt="// threat_scanner" width="100%"></p>
-<p align="center"><img src="assets/radar.svg" alt="radar" width="100%"></p>
+<p align="center"><img src="assets/h-pipeline.svg" alt="// ci_cd_pipeline" width="100%"></p>
+<p align="center"><img src="assets/pipeline.svg" alt="ci/cd pipeline" width="100%"></p>
 
 <p align="center"><img src="assets/h-telemetry.svg" alt="// telemetry" width="100%"></p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Ehsan2005oc21/Ehsan2005oc21/output/github-snake-dark.svg" alt="snake" width="100%">
+  <img src="assets/snake.svg" alt="snake" width="100%">
 </p>
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ehsan2005oc21&show_icons=true&hide_border=true&count_private=true&bg_color=02060d&text_color=d4d4d4&title_color=ffffff&icon_color=00d9ff&border_color=0b1522" alt="stats">
