@@ -14,30 +14,67 @@
 <p align="center"><img src="assets/h-whoami.svg" alt="// whoami" width="100%"></p>
 <p align="center"><img src="assets/terminal.svg" alt="terminal" width="100%"></p>
 
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 <p align="center"><img src="assets/h-subject.svg" alt="// subject_file" width="100%"></p>
-<p align="center">
-
-  <img src="assets/portrait-2.jpg" alt="Ehsan Farahmand" width="300">
-</p>
+<p align="center"><img src="assets/subject.svg" alt="subject" width="100%"></p>
 
 <details>
 <summary><code>$ cat portrait.txt</code></summary>
 
 ```text
-'''.''.'''''...'..'......'''''.'''''..'.'''''''''''''''''''''''''''''`'`^`'`,';;`''`
-;,"^`'.''.'...........'..''''''.''''`^.''.''''``''''`''''''''''''''...''`''''',,''`'
-''....................  .....'`:`';Il:"<{i^^;,iI^,''`''''''''''''''''''":^`'''II'.''
- ..............'..''. "".^I;`"~--[?tt?-~+[~}jn{i+~+i,``^``''`''''''''''`^''''':;'''`
-.........''.''.''.^' li>|<l_;i+>?>_+,:))i,^!Yz<^:>+~~l+~i:;"`'``'''''''``'''''::''''
-..... ...'.''..''.":`:<t1fn[~<,'..!:!l.'"^I]^`}^'iI,<:il<f[]^^^,,^'''``^,^''''''''''
-.........''..'.  `>||+l;l~_,^""^. ;:^ "-i;''``l,',I.,;^.',,l!i)!ll'^```^"`''''^`''`'
-...'... .''''.^li<_}u+I,"  ,.""   `^ .^l'.``   `l` `:l!:'.'',^l]^<-_;`^",^^^^^""^^^`
-''..'.'.''''',i1|-;_]~,' .,;.I^ ^::^ ^'' `,'..'.'' `l^   ':`..'^l!l-?xi;;"""^`^^^``'
-...'....'''.:_</QxI^:,```,``I^```.`".'^. `' `^`      .'.''^`'...^.,,;||ui`^```^^``'`
-.''.'....''.'I~>fn?`  `,^,;>:^",`;I!!"'.`..':'   .   .'`. ...   ..:}>`.>/>^:"^^^`^``
-.'......'''.;/)'iiiI''>j)rYucvt|?!l<+?+l,""^^'.. '.`  ' .'''.    ..^;^',:oi;`^^^'```
-'''.''..'''.;[Jf!"";:n$$$$$$$$%kUcUntff|+il;""^`^' '.   .'.''.   ..  .`l'Ju;^^^^^^^^
-'''''''''`'`',)Jt<!^J$$$$$$$$$%h0dbQcf){?-~iI::,l,' '..'`. ..''. .....' ltJii",""^^,
+`"^^,;;Il,^`````^"^^^"",,,,,,,,,:,,",,,,:::;;::;;:::,,,,,,:,,,,,,^":,",,::,,;I,,,,:,
+"^``";Il!,`^^^^^``^^^"^^,,,,,,",",,:,""^,,,,:::::,:::,""",,,,,:,:,::;I,:;:,,,::"^",,
+`'```:I!I^^``^`^```"""^^",,",:,,,;;:,,:,,",,:;,,,;,,,,:::,::::,::;;,::,,",,,"",,"`""
+"^``";lii:"""^^^""""""""",:,,;::::::,i+iI~i~~,,:I~;II:IiI;;lIIlll!Ii<<+~><i<><<jnfjf
+`,`^,IIII,^^"^^^^""^""",,,::,,,i>::;>1{11U(l,^;,:}+?)<!>!i!IIIl!lI:l~~_??+~~~~i?-_++
+`^^",l!!iI"^^"""""":,,,,:::,,;!({)}}]|[i?t~1_-,^'!:"",+_,^"!:l>il;;I+-i!iilI;II,:;;:
+^``""I!!i,`""^^^"""",,,,,,ii>[{n)(zc?~i_[~,i~|?-1<!'  .`;;l><:"l:;,I>>;:::,:;I;:I;,"
+"^^^",,,:,,,,,,,,^":,,,,::<(cr/)-!li{U]n[`Il,'l+?~l"i<",IlI:?l,,';,I!iI,I,::;;;I,,;:
+;"^",,,""""^^",""",,,,Il~{juv|nc{>:`!<,`."il,`;[-`;?-?,`     .:,`I:`IiIIiil;I!!ll!>>
+l!lll,,I:"^""^^^",:,;~+|Jjrc|:,,)[i-l'..,; .``l-I^I~:,l`;IiI ...'^'."^:I;I;:;:;:;;,;
+,::;l;i]~:^""^^,,,"">_nUxn)<:`!~<,l)i:``'.`""!}~!,'^",,I;!~,>^,l`"^`^`I,IIIl;;!II::l
+;,^",,:lI:"^,,,,""<i-Yj[[xvr)_]_^""<l,{i""i~>[,"<,. I; .^;,`~"^,`'''''^`;;IIIIlII;I!
+c|x1~!II;,``,,,,;i-/C+"+<!_tlI^..',i:,:`'.;<;.I:'`' ^``^:'.`'^`""^`````";I!il~~-~<-[
+~_([_+_?<:^"",,,i<-[|{x:`^`^;"`^:I;I,I;,```^"'.",''.''.`'..`'. `,^'^````,:Illll>><_}
+",^^,::::,,,,,"~)r+-~jC~II'`^`":<ilii,,II:;iii>II;,:,,,^`'`^'''`^^";,`",`:l!IlllI;I!
+Il::::,:I:,,,",I>(-~i>I,'`:-|fLZnvu/{{1}[{~?{)1{)[+~?-~i!::,"`.'..''..'`'"i-+~~ii!<>
+~~~+~i>il:^,::;,ij~_r-,`!i{ZB$$$$$$$$%pZCcnt/|)|//()1{[+>i>>I,'... '''..'^I>!l<+~~_~
+",::;;ll:,,:,,,,;,,i,<+!_zQ$$$$$$$$$$$@MMhOJQQXnxj/|(|){_+~i:,^'`' .```..">i<iiiil!>
+:+}+~iIll:,,,,,,!;"-<><|b$$$$$$$$$$$$$$@#bp0ZOLXnj/|((|/1[[[+!,^^`. .... `iii!<_~>_?
+,!~i<<i-_;,",,,,:,l<l;~d$$$$$$$$$$$$$$$%MawQZJcnnf/|/tt/1{){?<;^^``.''.` "iiiii>i!ll
+^":;,,,li;,,",:::I:I+,)$$$$$$$$$$$$$$$$$$*kkmJcxft//|()|1{)){}-I:'''''.`',iii!i!!!lI
+Zhu}j{-~+l,,,,::;;:,I,j$$$$$$$$$$$$$$$$$$$$8hqLzvzn/()}[[?[})(/1>"````''.;i!!!i>i>I:
+$$$W$$$J{>,,,::;;;::;;/$$$$$$$$$$$$$$$$$$$$B*pwYvj/){]<<_-_-]{)){l,^"^. `!lllI!i!II;
+i~i~)|1?]!^,:::,:;:;;Iu@db*8$$$$$$$$$$$$$$#dLr)-l,^``'^""""l_]}{}l```:^^<[?i;:;IIII:
+!i!lI;;li;^,,,,,:,:;:!Z|{<!i~;!+1Jq&$$$$$knt>,,,;!<__+_-+~>!>?]->,,^l-[jn()_!ili!>!i
+~<ii!!!ii:,,,,::::,,,!IZCtnXu1_i!ii)w%$hqv<ii<<>-1(}-+~<+-}}]?<l><,:(vunv?1!IIIil!ll
+,:,:::;;I;,:,"":,,!+{{~qkrOpCt]<i><i?d$J}!<~i<l,Il!I:,",,Il{!;-1|);l)(1nY(~;II;lII;:
+l;:;;IIIl:,:,",::"~r-i>I<!"^II",Ii:I~rn[!iI,::^'`'i!i><``;:~+{||//[~/t}_1n!IIII<!ili
+lIl:,I::!;",,,:;::,:i,`"_-<i__1)^`"!iZ$L)il,``^`'"}?[!~,``"i})///|1}uf>i[/;IIl!I;;II
+ac[ZX?v/iI,,,,,:::::ll,"~?]){_+~:,li}$$pt+i"``;,^`;!lIlIII:]jt/|()+)r>|n(-:;IIlIlllI
+$mc$$m$$~I,,,:,,:::;:l;^><<!;,`';~~}a$$O1+-<,`;I;,^^I!!>~+(Xznj()}_{|vcn1II;II!IlllI
+":l>il+>>I"^,,",,,,::,;:~hOUc//ffvJM$$$C(-_?_+_[(t/(/jnYUQZQCuj{{-i-xnj)!II;IIIIl!i!
+hvIl!l;li;^",,,,,,,,:;IIIM$$$$$$@8*$$$$Jt}?~><}nCmqpbdpwZmQLCct}-~l+!<l,:;;;;I;;,;I;
+WzIl>!Ii>;,^,,,"",:::;II;i$$$$$$$$$$$$%Jt[?<<<-cq*M&WModwOCJYvf1->!~II:IIII;Ilii!iil
+,;l;;:;;I;,,,,,::,,;;;lII;n$$$$$$$$$$$$#Uxrnxf{jUd*#*#hpZCUvvr/[?Ii~II;;,:;;:;;:II:"
+|_!IIIlIl;,,,,,,,,::;;Il!!>%$$$$$$$$$$*MYj){[[1/jcQZZwwwQXznff)[<,~_I;I:;::II;;I!I;;
+Wc!iiI;I!:,,::,,:;:;;IlI!!!|$$$$$$$MU(}jz}I'',i_-[|vYYJOUcujt/?~;I)-lI;I;::::I;I;;Il
+~<i!!l;;l;,,,::;:;;IIllIll!<j$$dnffjtcrtUY{<~i!!:,,i[vJLXjjt)-!::)j)><ii~i>~~+-+-?[_
+Il!!!~(?I;,,,:;;;I;IIlllll!l>v$/(xXZCUQqLuurftt{_{r~inQc/1/]<I"^_/|{ilIIIIIIIIll!II~
+iill;c$*iI,:::;IIIIIlIllll!!>iL$%%@qd#acrxr|?~<<[nOwUYYn(_?!"`,?//){->IIIIIIIIII:Ii<
+IlI!ii_<iI,;;:;;;IIllll!ii!l!i>n$$$$$$%mLkpYnrnXLC0mOX((?il:`I[tf|)}]?!^^:llll!Illll
+([i<<1v(il;;II;;;IIIlllll!!!!!i~Y$$$$$mct{fXCqhqQUUcx)_~!;^">)jxj/({?+-~:":;Ii<}{}-[
+r1~+~noU~i;;IIIIIIllll!ii!!!>il<<O$$$$$%x)tuLbkQc/|/}~:^,`;?/xnxrj)[]__]~^```,l~<<~}
+ii!!>iIlil;;IIIIIlI!!li<>~~>l;Ili>jh8$$#LmCzY/(|?iii!:^`,~(fuvnrjt)}-_?[l'``'^"'. '`
+-+{?_[u/~>;III!!i>l:,i~,,il"`;;",~){)(1t/](tt]]>iIl;"`,~}jnXYcnrj|)}]-}_`....`''..'`
+}-)[[)Cu~>!Il!!!!;``Ii;:Il"`;:",l_>)li>!!I">~<>"":",i[)|fzUJUznrf|1{}[-,. '.'^"^"^,"
+-~>iil::;:lIlI"''''^;;I;:I,,'',,!i:k*Y?i;";^^,I<~?}(rurrcCCJYvj/|)))1-,'`'````^``'^`
+>>+I^`,;;;I;lI,`^"`^`^,,:ll`.`;,l!IQ$$$$Wwab0OLLQJCLJXvXLQLUvj|||)11~".````^'.'....'
+;i+;,,,"^^",:I,`'```'`'^I>!`.`::Il>>M$$$$$$$$$$MhhbqQUYOZLCcj//jf(-l````''``":``^^^`
+,~!^,;,``^"";:' .`^^'``:l~I`.`;IIil!iJao$$$$$W**admLCQOwmQcj|(/1?!^`````.'..^^`^``",
+,<,.`":,``";;` ..`^^`":Iii;^.`,lII!;;,~jJM$$%hpO0UYzXCmpZXf]_+~I^```'````''^`'.'''.`
+"<"..^,I,`":^ ...'"^,;Ii~I,^.'""lII!;,,I+{LpQcxt/)1)/vJUj-i;,"``````''..`'""`":^"^``
+^!` .`"II":^. .'^,,:;Il<i::^.',^:I;I!!:"^:!-[-__?-_-[(}~:^`````^^^"^"^^",:,,,l;:I!li
 `````^''``'`''~_U|lc$$$$$$$$$%awmOYut{[?+__-?<!;;;^...        ''     .''`{q;":^^^`^^
 ....''''''`'''`"|Yr$$$$$$$$$$%MbqJuf/)1[}[]]+>iii;,"'.. ..    .'     . . ^Uv)?``^``^
 ```''''````'''`'^x$$$$$$$$$$$$@pbqCXvt)[]??+<<<~<!;^''''........         '.-n|,```^^
@@ -82,20 +119,15 @@
 
 </details>
 
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 <p align="center"><img src="assets/h-toolkit.svg" alt="// toolkit" width="100%"></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=go,docker,githubactions,linux,bash,git,github&theme=dark" alt="skills">
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Golang-02060d?style=for-the-badge&logo=go&logoColor=00d9ff&labelColor=02060d&color=0a84ff" alt="Go">
-  <img src="https://img.shields.io/badge/Docker-02060d?style=for-the-badge&logo=docker&logoColor=00d9ff&labelColor=02060d&color=0a84ff" alt="Docker">
-  <img src="https://img.shields.io/badge/CI%2FCD-02060d?style=for-the-badge&logo=githubactions&logoColor=00d9ff&labelColor=02060d&color=0a84ff" alt="CI/CD">
-  <img src="https://img.shields.io/badge/Cybersecurity-learning-02060d?style=for-the-badge&logo=hackthebox&logoColor=00d9ff&labelColor=02060d&color=00d9ff" alt="Cybersecurity">
-</p>
+<p align="center"><img src="assets/toolkit.svg" alt="toolkit" width="100%"></p>
 
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 <p align="center"><img src="assets/h-pipeline.svg" alt="// ci_cd_pipeline" width="100%"></p>
 <p align="center"><img src="assets/pipeline.svg" alt="ci/cd pipeline" width="100%"></p>
 
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 <p align="center"><img src="assets/h-telemetry.svg" alt="// telemetry" width="100%"></p>
 <p align="center">
   <img src="assets/snake.svg" alt="snake" width="100%">
@@ -108,10 +140,12 @@
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ehsan2005oc21&layout=compact&hide_border=true&bg_color=02060d&text_color=d4d4d4&title_color=00d9ff" alt="langs">
 </p>
 
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 <p align="center"><img src="assets/h-about.svg" alt="// about_me" width="100%"></p>
 
 I'm **Ehsan Farahmand**, known online as **Ehsan2005oc21**, a Computer Engineering student at **IAU Urmia**. I build with **Go**, ship with **Docker** and **CI/CD** pipelines, and I'm diving deep into **cybersecurity** and its tooling. My goal is to build systems that are fast, automated and secure by design, where security isn't an afterthought but part of the pipeline from the first commit. Feel free to reach out.
 
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 <p align="center"><img src="assets/h-connect.svg" alt="// establish_connection" width="100%"></p>
 <p align="center">
   <a href="https://t.me/EhsanFarahmand"><img src="https://img.shields.io/badge/TELEGRAM-02060d?style=for-the-badge&logo=telegram&logoColor=white&labelColor=02060d&color=00d9ff" alt="Telegram"></a>
