@@ -16,7 +16,7 @@
 
 <p align="center"><img src="assets/h-subject.svg" alt="// subject_file" width="100%"></p>
 <p align="center">
-  <img src="assets/portrait-1.jpg" alt="Ehsan Farahmand" width="300">
+
   <img src="assets/portrait-2.jpg" alt="Ehsan Farahmand" width="300">
 </p>
 
